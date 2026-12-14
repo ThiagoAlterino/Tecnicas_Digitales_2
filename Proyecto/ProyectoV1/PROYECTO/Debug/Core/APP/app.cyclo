@@ -1,0 +1,9 @@
+../Core/APP/app.c:110:6:app_init	1
+../Core/APP/app.c:121:6:vTaskInit	1
+../Core/APP/app.c:150:6:vTaskMAX30102	21
+../Core/APP/app.c:317:6:vTaskEMG	1
+../Core/APP/app.c:325:6:vTaskDisplay	3
+../Core/APP/app.c:346:6:Ploteo_Senal_Temp	2
+../Core/APP/app.c:370:6:Ploteo_FFT	6
+../Core/APP/app.c:427:6:Actualizar_MAX30102	2
+../Core/APP/app.c:449:6:UI_Dibujar_Marco	1
